@@ -1,0 +1,1 @@
+Contains the game-specific declarations for The Isle.
