@@ -2,13 +2,13 @@ Stores prime elder eligibility and the completion status of its associated condi
 
 Prime eligibility requires at least five of the ten conditions to be satisfied.
 
-To grant prime eligibility, satisfy the required conditions and apply the struct using `SetEligiblePrimeElderData()`.
+To grant prime eligibility, satisfy the required conditions and apply the struct using `TIDinosaurBase.SetEligiblePrimeElderData()`.
 
 ## bIsEligiblePrime
 
 Whether prime elder eligibility has been attained.
 
-Automatically recomputed from the condition flags until eligibility is locked in at 75% growth. Setting this field directly or calling `ServerSetPrimeEligible()` alone does not ensure persistent eligibility.
+Automatically recomputed from the condition flags until eligibility is locked in at 75% growth. Setting this field directly or calling `TIDinosaurBase.ServerSetPrimeEligible()` alone does not ensure persistent eligibility.
 
 ## bPrimeCondition1
 
