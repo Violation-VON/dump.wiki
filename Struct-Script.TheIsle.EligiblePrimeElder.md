@@ -8,7 +8,7 @@ To grant prime eligibility, satisfy the required conditions and apply the struct
 
 Whether prime elder eligibility has been attained.
 
-Automatically recomputed from the condition flags until eligibility is locked in at 75% growth. Setting this field directly or calling `TIDinosaurBase.ServerSetPrimeEligible()` alone does not ensure persistent eligibility.
+Automatically recomputed from the condition flags until eligibility is locked in at 75% growth. Setting this field alone is ineffective, as its value is overwritten upon recalculation.
 
 ## bPrimeCondition1
 
