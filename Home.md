@@ -42,3 +42,16 @@ Return value description.
 - Use exact, case-sensitive member and parameter names.
 - The first paragraph of a member description serves as its summary.
 - Links must use absolute HTTP(S) URLs.
+
+## Symbol links
+
+Enclose symbol names in backticks to automatically link to their reference pages.
+
+For example, when documenting `TICharacterBase`:
+
+- `GetHealth()` links to a method of the current declaration.
+- `CustomizerDataBase` links to a struct in the same package.
+- `TIDinosaurBase.GetGrowth()` links to a method of another class in the same package.
+- `/Script/Engine.Actor` links to a class in another package.
+
+Parentheses are optional when referencing methods. Symbols that cannot be uniquely resolved remain inline code.
