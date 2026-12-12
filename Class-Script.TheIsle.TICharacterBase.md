@@ -16,7 +16,7 @@ Venom status from Troodon pounces.
 
 ## GetHallucinationStatus
 
-Hallucination status from Dilophosaurus bites.
+Gets the hallucination status from Dilophosaurus bites.
 
 ## GetGrowth
 
