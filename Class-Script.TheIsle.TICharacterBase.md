@@ -15,3 +15,35 @@ Venom status from Troodon pounces.
 ## GetHallucinationStatus
 
 Hallucination status from Dilophosaurus bites.
+
+## GetGrowth
+
+Gets the growth of the character.
+
+### Returns
+
+Growth percentage from 0 to 1.
+
+## GetIsAlive
+
+Gets whether the character is alive.
+
+### Returns
+
+`true` if alive, `false` if a corpse.
+
+## GetWeight
+
+Gets the character’s weight.
+
+### Returns
+
+Weight in kg.
+
+## IsFemale
+
+Gets the gender of the character.
+
+### Returns
+
+`true` if female, `false` if male.
