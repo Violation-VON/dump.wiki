@@ -11,3 +11,7 @@ Maximum health points.
 ## GetVenomStatus
 
 Venom status from Troodon pounces.
+
+## GetHallucinationStatus
+
+Hallucination status from Dilophosaurus bites.
