@@ -51,3 +51,7 @@ Gets the gender of the character.
 ## ID
 
 Identifier of the live character.
+
+## GetBacteria
+
+Gets the amount of bacteria caused by Ceratosaurus bites.
