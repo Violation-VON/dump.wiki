@@ -4,6 +4,8 @@ Represents a character in the world.
 
 Current health points.
 
+See `GetMaxHealth()` for max.
+
 ## GetMaxHealth
 
 Maximum health points.
