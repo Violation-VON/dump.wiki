@@ -1,3 +1,5 @@
+Nutrient type.
+
 ## EN_Carb
 
 Alpha (α, carbs).
