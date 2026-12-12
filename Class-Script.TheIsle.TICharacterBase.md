@@ -47,3 +47,7 @@ Gets the gender of the character.
 ### Returns
 
 `true` if female, `false` if male.
+
+## ID
+
+Identifier of the live character.
