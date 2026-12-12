@@ -7,3 +7,7 @@ The supplied value may be overwritten upon eligibility recalculation. To grant p
 ## NutrientsStruct
 
 Nutrient values of the dinosaur.
+
+## AncestorIds
+
+`TICharacterBase.ID`s of this dinosaur’s ancestors.
