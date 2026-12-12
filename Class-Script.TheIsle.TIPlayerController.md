@@ -7,3 +7,15 @@ Called when a player sends a chat message.
 - `NewText` Message being sent.
 - `ChatPlayerController` Sender’s controller.
 - `ChatMode` Chat in which the message is sent.
+
+## SteamId
+
+[Steam ID](https://steamid.io/) of the player.
+
+## GetIsAdminCred
+
+Gets whether the player is a server admin.
+
+### Returns
+
+`true` if an admin, `false` otherwise.
