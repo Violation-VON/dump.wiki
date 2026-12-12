@@ -14,4 +14,4 @@ Stores character nutrient values.
 
 ## LastNutrientEaten
 
-Last nutrient eaten by the character.
+Last nutrient eaten by the dinosaur.
