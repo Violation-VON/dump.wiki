@@ -1,3 +1,5 @@
+Represents a dinosaur character.
+
 ## ServerSetPrimeEligible
 
 Sets prime elder eligibility without modifying the associated condition flags.
