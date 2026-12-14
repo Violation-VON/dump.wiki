@@ -5,7 +5,7 @@ Horizontal rotation around the `Vector.Z` axis relative to the world forward dir
 - North (-`Vector.Y`) is `-90`
 - East (+`Vector.X`) is `0`
 - South (+`Vector.Y`) is `90`
-- West (-`Vector.X`) is `180` or `-180`
+- West (-`Vector.X`) is `-180`
 
 Compass heading $\theta \in [0, 360)$ can be calculated as:
 
