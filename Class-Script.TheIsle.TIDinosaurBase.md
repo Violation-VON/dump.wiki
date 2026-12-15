@@ -38,7 +38,7 @@ Sets the completed prime elder tasks and controls prime eligibility.
 
 Prime eligibility tasks of the dinosaur.
 
-See `GetEligiblePrimeElderData()` and `SetEligiblePrimeElderData()`,
+See `GetEligiblePrimeElderData()` and `SetEligiblePrimeElderData()`.
 
 ## Eggs
 
