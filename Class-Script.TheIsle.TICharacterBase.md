@@ -57,3 +57,35 @@ Identifier of the live character.
 ## GetBacteria
 
 Gets the amount of bacteria caused by Ceratosaurus bites.
+
+## ReplicatedMutationsData
+
+Mutations of this character.
+
+## MutationsRequirementsData
+
+Unlocked secret/hidden mutations.
+
+## VenomStatus
+
+Venom status from Troodon pounces.
+
+## HallucinationStatus
+
+Hallucination status from Dilophosaurus bites.
+
+## ElderReplicationStacks
+
+Number of times the character has entombed.
+
+## ReplicatedNegativeEffects
+
+Active negative effects on this character.
+
+## CustomizerData
+
+Character skin and sex data.
+
+## PlayerController
+
+Player controller of this character.
