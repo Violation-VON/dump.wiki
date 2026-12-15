@@ -2,7 +2,7 @@ Nutrient type.
 
 ## EN_Carb
 
-Alpha (α, carbs).
+Alpha (α, carbohydrates, carbs).
 
 ## EN_Protein
 
