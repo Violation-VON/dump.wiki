@@ -33,3 +33,13 @@ Sets the completed prime elder tasks and controls prime eligibility.
 ### Params
 
 - `NewData` Prime tasks completion data.
+
+## EligiblePrimeElderData
+
+Prime eligibility tasks of the dinosaur.
+
+See `GetEligiblePrimeElderData()` and `SetEligiblePrimeElderData()`,
+
+## Eggs
+
+Gestated eggs of this dinosaur.
