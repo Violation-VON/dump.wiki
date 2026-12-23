@@ -112,4 +112,4 @@ Mutation value, or 0 if the mutation is not equipped.
 
 ## GetGroupID
 
-See `GroupId`.
+Retrieves the character’s `GroupId`.
