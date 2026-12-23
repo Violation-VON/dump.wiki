@@ -89,3 +89,21 @@ Character skin and sex data.
 ## PlayerController
 
 Player controller of this character.
+
+## GroupId
+
+Identifier of the group to which the character belongs.
+
+All characters have a group, even if they are the only member.
+
+## IsLifecycleMutationEquipped
+
+Retrieves the effective value of the specified lifecycle mutation.
+
+### Params
+
+- `MutationToCheck` Mutation name.
+
+### Returns
+
+Mutation value, or 0 if the mutation is not equipped.
