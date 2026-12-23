@@ -109,3 +109,7 @@ Retrieves the effective value of the specified lifecycle mutation.
 ### Returns
 
 Mutation value, or 0 if the mutation is not equipped.
+
+## GetGroupID
+
+See `GroupId`.
