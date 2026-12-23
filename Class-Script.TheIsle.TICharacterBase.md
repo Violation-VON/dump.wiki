@@ -96,6 +96,8 @@ Identifier of the group to which the character belongs.
 
 All characters have a group, even if they are the only member.
 
+See `Group`.
+
 ## IsLifecycleMutationEquipped
 
 Retrieves the effective value of the specified lifecycle mutation.
