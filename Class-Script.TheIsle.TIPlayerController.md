@@ -19,3 +19,11 @@ Gets whether the player is a server admin.
 ### Returns
 
 `true` if an admin, `false` otherwise.
+
+## ClientShowNotification
+
+Shows a notification toast above the player’s chat that is visible for a few seconds.
+
+### Params
+
+- `Message` Text in the notification toast.
