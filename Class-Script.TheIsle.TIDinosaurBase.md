@@ -43,3 +43,11 @@ See `GetEligiblePrimeElderData()` and `SetEligiblePrimeElderData()`.
 ## Eggs
 
 Gestated eggs of this dinosaur.
+
+## SetGrowth
+
+Sets the dinosaur’s growth.
+
+### Params
+
+- `NewGrowth` Growth percentage from 0 to 1.
