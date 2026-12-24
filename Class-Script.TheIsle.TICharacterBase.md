@@ -118,4 +118,4 @@ Retrieves the character’s `GroupId`.
 
 Retrieves the character skin and sex data.
 
-For modifications, use `CustomizerData` directly.
+For modifications, use the `CustomizerData` field directly.
