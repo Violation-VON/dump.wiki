@@ -44,7 +44,7 @@ Weight in kg.
 
 ## IsFemale
 
-Gets the gender of the character.
+Gets the sex of the character.
 
 ### Returns
 
