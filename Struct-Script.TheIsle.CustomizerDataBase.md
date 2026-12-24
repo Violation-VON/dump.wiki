@@ -1,8 +1,8 @@
-Stores character skin and gender data.
+Stores character skin and sex data.
 
 ## bIsFemale
 
-Gender of the character.
+Sex of the character.
 
 See `TICharacterBase.IsFemale()`.
 
