@@ -44,7 +44,7 @@ Weight in kg.
 
 ## IsFemale
 
-Gets the sex of the character.
+Gets the gender of the character.
 
 ### Returns
 
@@ -113,3 +113,9 @@ Mutation value, or 0 if the mutation is not equipped.
 ## GetGroupID
 
 Retrieves the character’s `GroupId`.
+
+## GetCustomizerData
+
+Retrieves the character skin and sex data.
+
+For modifications, use `CustomizerData` directly.
