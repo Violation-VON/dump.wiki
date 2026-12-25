@@ -27,3 +27,7 @@ Shows a notification toast above the player’s chat that is visible for a few s
 ### Params
 
 - `Message` Text in the notification toast.
+
+## PrepareSafeLogout
+
+Starts a safe logout.
