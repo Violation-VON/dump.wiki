@@ -22,7 +22,7 @@ Gets whether the player is a server admin.
 
 ## ClientShowNotification
 
-Shows a notification toast above the player’s chat that is visible for a few seconds.
+Shows a notification toast that is visible for a few seconds above the player’s chat.
 
 ### Params
 
